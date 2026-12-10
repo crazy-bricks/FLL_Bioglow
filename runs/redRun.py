@@ -8,3 +8,6 @@ from pybricks.tools import wait, StopWatch
 
 def redRun (mv: DriveBase, hub: PrimeHub, rigth: Motor, left: Motor):
     wait(1)
+    rigth.run_angle(1000, 120, wait= False)
+    mv.straight(400)
+    rigth.run_angle(1000, -190)
